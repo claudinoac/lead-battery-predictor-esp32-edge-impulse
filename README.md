@@ -4,6 +4,9 @@ On-device machine learning that estimates the **state of charge (SoC)** of a 12 
 
 At boot, a 12 V lead-acid battery has no coulomb-counter history, so the remaining capacity is unknown. This project replaces the usual voltage-lookup table with a small neural network that reads a short window of electrical and thermal measurements and predicts SoC (0–100 %), which the firmware then converts to remaining mAh and shows on the onboard OLED.
 
+Link to project on Edge Impulse Platform: https://studio.edgeimpulse.com/public/1181409/latest
+Link to this project on Github: https://github.com/claudinoac/lead-battery-predictor-esp32-edge-impulse
+
 ---
 
 ## Highlights
